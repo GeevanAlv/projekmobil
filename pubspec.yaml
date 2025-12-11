@@ -1,0 +1,59 @@
+name: career_path_planner
+description: "A comprehensive career planning app using AI and DSS."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' 
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- CORE DEPENDENSI (DIPERBAIKI) ---
+  
+  # HARUS 2.x ke atas
+  firebase_core: ^2.24.2 
+  # HARUS 4.x ke atas
+  firebase_auth: ^4.15.3 
+  # HARUS 6.x ke atas
+  google_sign_in: ^6.1.6 
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  
+  # Gemini AI integration
+  google_generative_ai: ^0.4.0
+  
+  # Penyimpanan Data Lokal
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # --- UTILITIES & VISUALISASI ---
+  
+  # Charts and visualizations (fl_chart API-nya sudah kita perbaiki)
+  fl_chart: ^0.66.2 # Ganti dari 1.1.1 ke versi 0.66.2 yang lebih stabil untuk Flutter 3.x
+  
+  # PDF generation
+  pdf: ^3.10.4 
+  printing: ^5.11.1
+  
+  # UI dan Utilities
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+  hive_generator: ^2.0.1 
+  build_runner: ^2.4.9 
+
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
